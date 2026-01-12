@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace | Basket Chain</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item"><i class="fas fa-th-large"></i></div>
+                <div class="icon-item active"><i class="fas fa-shopping-basket"></i></div>
+                <div class="icon-item"><i class="fas fa-file-alt"></i></div>
+                <div class="icon-item"><i class="fas fa-heart"></i></div>
+                <div class="icon-item"><i class="fas fa-comment-dots"></i></div>
+                <div class="icon-item"><i class="fas fa-cog"></i></div>
+                <div class="icon-item"><i class="fas fa-question-circle"></i></div>
+            </div>
+            <div class="logout-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navigation -->
+            <nav class="top-nav">
+                <div class="brand">Basket Chain</div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="nav-actions">
+                    <i class="far fa-heart"></i>
+                    <i class="far fa-bell"></i>
+                    <div class="user-profile-circle" id="userInitials">RH</div>
+                </div>
+            </nav>
+
+            <div class="content-body">
+                <!-- Breadcrumbs & Header -->
+                <div class="breadcrumb">Home > Marketplace</div>
+                <header class="page-header">
+                    <h1>Browse Marketplace</h1>
+                </header>
+
+                <!-- Filters Section -->
+                <section class="filters-section">
+                    <div class="filter-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search by products, farmers, location...">
+                    </div>
+                    <div class="filter-dropdown">
+                        <span>All Categories</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-dropdown">
+                        <span>All Location</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-dropdown">
+                        <span>Any Price</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-btn">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                </section>
+
+                <!-- Product Grid -->
+                <section class="product-grid" id="productGrid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Pretty Savas</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>Jake's Farm • Abuja</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦24,000/20kg</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Tomato Jos</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦50,000/140kg</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Agric Fowl</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>Jeckerson's Farm • Calabar</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦25,000/Fowl</span>
+                                <span class="stock"></span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                     <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                     <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                     <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div> <div class="product-card">
+                        <div class="product-img-placeholder">
+                            <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Senkes Rice</h3>
+                            <div class="farmer-info">
+                                <div class="farmer-avatar"></div>
+                                <span>John's Farm • Lagos</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">₦70,000/Bag</span>
+                                <span class="stock">650kg Available</span>
+                            </div>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
