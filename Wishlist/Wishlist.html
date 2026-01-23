@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basket Chain - My Wishlist</title>
+    <link rel="stylesheet" href="Wishlist.css">
+    <!-- Lucide Icons for the sidebar and header -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item"><i data-lucide="layout-grid"></i></div>
+                <div class="icon-item"><i data-lucide="shopping-basket"></i></div>
+                <div class="icon-item"><i data-lucide="clipboard-list"></i></div>
+                <div class="icon-item active"><i data-lucide="heart"></i></div>
+                <div class="icon-item"><i data-lucide="message-square"></i></div>
+                <div class="icon-item"><i data-lucide="settings"></i></div>
+                <div class="icon-item"><i data-lucide="help-circle"></i></div>
+            </div>
+            <div class="logout-icon">
+                <i data-lucide="log-out"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">Basket Chain</div>
+                <div class="search-bar">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="header-actions">
+                    <i data-lucide="heart"></i>
+                    <i data-lucide="bell"></i>
+                    <div class="user-avatar">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="User Avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Wishlist Section -->
+            <section class="wishlist-section">
+                <div class="wishlist-header">
+                    <h1>My Wishlist</h1>
+                    <p>4 saved products</p>
+                </div>
+
+                <div class="empty-wishlist">
+                    <p class="empty-title">Your wishlist is empty</p>
+                    <p class="empty-subtitle">Save products to easily find them later</p>
+                    <button class="browse-btn">Browse Products</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="Wishlist.js"></script>
+</body>
+</html>

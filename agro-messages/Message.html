@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | Basket Chain</title>
+    <link rel="stylesheet" href="Message .css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item"><i class="fas fa-th-large"></i></div>
+                <div class="icon-item"><i class="fas fa-shopping-basket"></i></div>
+                <div class="icon-item"><i class="fas fa-file-alt"></i></div>
+                <div class="icon-item"><i class="fas fa-heart"></i></div>
+                <div class="icon-item active"><i class="fas fa-comment-dots"></i></div>
+                <div class="icon-item"><i class="fas fa-cog"></i></div>
+                <div class="icon-item"><i class="fas fa-question-circle"></i></div>
+            </div>
+            <div class="logout-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navigation -->
+            <nav class="top-nav">
+                <div class="brand">Basket Chain</div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="nav-actions">
+                    <i class="far fa-heart"></i>
+                    <i class="far fa-bell"></i>
+                    <div class="user-profile-circle" id="userInitials">RH</div>
+                </div>
+            </nav>
+
+            <div class="messages-container">
+                <!-- Left Pane: Conversation List -->
+                <div class="conversation-pane">
+                    <div class="pane-header">
+                        <h1>Messages</h1>
+                        <p>15 Unread Messages</p>
+                        <div class="message-search">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search messages">
+                        </div>
+                        <div class="message-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="unread">Unread</button>
+                            <button class="filter-btn" data-filter="archived">Archived</button>
+                        </div>
+                    </div>
+
+                    <div class="conversation-list">
+                        <!-- Conversation Item 1 -->
+                        <div class="conversation-item unread">
+                            <div class="avatar-circle" style="background-color: #4caf50;">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="convo-info">
+                                <div class="convo-header">
+                                    <h3>John Adebayo</h3>
+                                    <span class="time">10 Mins</span>
+                                </div>
+                                <div class="convo-preview">
+                                    <p>Misunderstanding there, review the order note...</p>
+                                    <span class="unread-badge">3</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item 2 -->
+                        <div class="conversation-item active">
+                            <div class="avatar-circle" style="background-color: #9e9e9e;">
+                                <i class="fas fa-user"></i>
+                                <span class="online-status"></span>
+                            </div>
+                            <div class="convo-info">
+                                <div class="convo-header">
+                                    <h3>Temitope Fomxy</h3>
+                                    <span class="time">08:23</span>
+                                </div>
+                                <div class="convo-preview">
+                                    <p><i class="fas fa-check"></i> Yh, remodeled my farm to cont...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item 3 -->
+                        <div class="conversation-item">
+                            <div class="avatar-circle" style="background-color: #00bcd4;">
+                                <i class="fas fa-tractor"></i>
+                            </div>
+                            <div class="convo-info">
+                                <div class="convo-header">
+                                    <h3>JJ Farms & Stocks</h3>
+                                    <span class="time">Yesterday</span>
+                                </div>
+                                <div class="convo-preview">
+                                    <p>Please I happen to not have the proof of pa...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item 4 -->
+                        <div class="conversation-item">
+                            <div class="avatar-circle" style="background-color: #ff9800;">
+                                <i class="fas fa-egg"></i>
+                            </div>
+                            <div class="convo-info">
+                                <div class="convo-header">
+                                    <h3>Frixie's Poultry</h3>
+                                    <span class="time">Yesterday</span>
+                                </div>
+                                <div class="convo-preview">
+                                    <p>I recommend @temitopefarms for your chicke...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Pane: Empty State -->
+                <div class="chat-pane">
+                    <div class="empty-chat-state">
+                        <div class="empty-icon-circle">
+                            <i class="far fa-comment-dots"></i>
+                        </div>
+                        <h2>No Conversation Selected</h2>
+                        <p>Select an already existing conversations</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="Message .js"></script>
+</body>
+</html>

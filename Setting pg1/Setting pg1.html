@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basket Chain - Profile Settings</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item">
+                    <i class="fa-solid fa-table-cells-large"></i>
+                    <span class="icon-label">Dashboard</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="icon-label">Browse Marketplace</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span class="icon-label">My Requests</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span class="icon-label">Wishlist</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-comment-dots"></i>
+                    <span class="icon-label">Messages</span>
+                </div>
+                <div class="icon-item active">
+                    <i class="fa-solid fa-gear"></i>
+                    <span class="icon-label">Settings</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span class="icon-label">Help</span>
+                </div>
+            </div>
+            <div class="logout-section">
+                <div class="icon-item logout-icon">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span class="icon-label">Logout</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">Basket Chain</div>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="header-actions">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-bell"></i>
+                    <div class="user-avatar-small">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jake" alt="User Avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Settings Layout -->
+            <div class="settings-container">
+                <!-- Left Column: Menu -->
+                <div class="settings-menu">
+                    <h1>Profile Settings</h1>
+                    <nav class="menu-list">
+                        <a href="#" class="menu-item active">
+                            <div class="menu-item-content">
+                                <i class="fa-regular fa-user"></i>
+                                <span>Account Information</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <div class="menu-item-content">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>Business Details</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <div class="menu-item-content">
+                                <i class="fa-regular fa-bell"></i>
+                                <span>Notifications</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <div class="menu-item-content">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Security</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <div class="menu-item-content">
+                                <i class="fa-regular fa-credit-card"></i>
+                                <span>Payment Methods ( Coming Soon )</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Right Column: Form -->
+                <div class="settings-form-container">
+                    <h2>Account Information</h2>
+                    
+                    <div class="profile-photo-section">
+                        <div class="profile-photo">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jake" alt="Profile Photo" id="profile-img">
+                        </div>
+                        <div class="photo-actions">
+                            <label for="photo-upload" class="change-photo-btn">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i> Change Photo
+                            </label>
+                            <input type="file" id="photo-upload" hidden>
+                            <p class="photo-hint">JPG, PNG or GIF. Max size 2MB</p>
+                        </div>
+                    </div>
+
+                    <form class="settings-form">
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" value="Jake Richmond">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" value="richmondj@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" value="+234 902 1234 313">
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" value="Abuja, Nigeria">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" value="Nil">
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn-cancel">Cancel</button>
+                            <button type="submit" class="btn-save">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Basket Chain</title>
+    <link rel="stylesheet" href="PD.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item"><i class="fas fa-th-large"></i></div>
+                <div class="icon-item active"><i class="fas fa-shopping-basket"></i></div>
+                <div class="icon-item"><i class="fas fa-file-alt"></i></div>
+                <div class="icon-item"><i class="fas fa-heart"></i></div>
+                <div class="icon-item"><i class="fas fa-comment-dots"></i></div>
+                <div class="icon-item"><i class="fas fa-cog"></i></div>
+                <div class="icon-item"><i class="fas fa-question-circle"></i></div>
+            </div>
+            <div class="logout-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navigation -->
+            <nav class="top-nav">
+                <div class="brand">Basket Chain</div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="nav-actions">
+                    <i class="far fa-heart"></i>
+                    <i class="far fa-bell"></i>
+                    <div class="user-profile-circle" id="userInitials">RH</div>
+                </div>
+            </nav>
+
+            <div class="content-body">
+                <!-- Breadcrumbs -->
+                <div class="breadcrumb">Home > Marketplace > Tomato Jos</div>
+
+                <!-- Product Main Section -->
+                <section class="product-main">
+                    <!-- Left: Image Gallery -->
+                    <div class="product-gallery">
+                        <div class="main-img-placeholder">
+                            <!-- Main Image Placeholder -->
+                        </div>
+                        <div class="thumbnail-list">
+                            <div class="thumb-placeholder active"></div>
+                            <div class="thumb-placeholder"></div>
+                            <div class="thumb-placeholder"></div>
+                            <div class="thumb-placeholder"></div>
+                            <div class="thumb-placeholder"></div>
+                            <div class="thumb-placeholder"></div>
+                            <div class="thumb-placeholder"></div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Product Info -->
+                    <div class="product-details-info">
+                        <div class="title-row">
+                            <h1>Tomato Jos</h1>
+                            <div class="badges">
+                                <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                                <span class="verified-badge">Verified Product</span>
+                            </div>
+                        </div>
+
+                        <div class="farmer-card">
+                            <div class="farmer-avatar-placeholder"></div>
+                            <div class="farmer-meta">
+                                <h3>John Adebayo</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Lagos State, Nigeria</p>
+                            </div>
+                            <button class="btn-profile">View full profile <i class="fas fa-arrow-right"></i></button>
+                        </div>
+
+                        <div class="price-section">
+                            <div class="price-row">
+                                <span class="price">₦50,000</span>
+                                <span class="unit">per 140kg</span>
+                            </div>
+                            <div class="stock-info">
+                                <p><i class="fas fa-box"></i> 5,000 Kg Available</p>
+                                <p>Minimum Order - 70kg</p>
+                            </div>
+                        </div>
+
+                        <div class="quantity-selector">
+                            <label>Quantity (KG)</label>
+                            <div class="selector-controls">
+                                <button id="minusBtn">-</button>
+                                <input type="number" id="quantityInput" value="70" min="70">
+                                <button id="plusBtn">+</button>
+                            </div>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="btn-quote"><i class="far fa-paper-plane"></i> Request Quote</button>
+                            <div class="secondary-actions">
+                                <button class="btn-save"><i class="far fa-heart"></i> Save</button>
+                                <button class="btn-share"><i class="fas fa-share-alt"></i> Share</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Product Tabs/Details -->
+                <section class="product-tabs">
+                    <div class="tab-header">
+                        <span class="active">View Available Products</span>
+                    </div>
+                    <div class="tab-content">
+                        <div class="description-col">
+                            <h3>Description</h3>
+                            <p>Tomato Jos is a fresh, farm grown tomato sourced directly from trusted growers. It is ripe, firm, and rich in natural flavor, making it ideal for cooking, sauces, and everyday meals. Carefully harvested to ensure quality and freshness from farm to basket.</p>
+                        </div>
+                        <div class="specs-col">
+                            <h3>Specifications</h3>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Label</th>
+                                        <th>Value</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Category</td>
+                                        <td>Vegetables</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Variety</td>
+                                        <td>Fresh Tomato Jos</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Harvest Date</td>
+                                        <td>December 2025</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Delivery</td>
+                                        <td>Buyer arranges</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="reviews-col">
+                            <h3>Reviews</h3>
+                            <p class="no-reviews">No reviews yet for Product No. 12093</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Request Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request Quote</h2>
+                <p>Send a purchase request to JJ Stocks</p>
+            </div>
+
+            <div class="modal-product-summary">
+                <div class="product-brief">
+                    <div class="product-img-circle-small"></div>
+                    <div class="product-meta-small">
+                        <h3>Pinkie Piglets</h3>
+                        <p>Jeckerson Jeffery</p>
+                    </div>
+                </div>
+                <div class="divider-v"></div>
+                <div class="price-brief">
+                    <h3>₦160,500/Piglet</h3>
+                    <p>150 available</p>
+                </div>
+            </div>
+
+            <form id="quoteForm">
+                <div class="form-group">
+                    <label>Quantity Needed</label>
+                    <input type="text" placeholder="5 Piglets ( Minimum order )" id="modalQty">
+                </div>
+
+                <div class="form-group">
+                    <label>Delivery Location</label>
+                    <input type="text" placeholder="Enter your delivery address">
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Delivery Date</label>
+                    <div class="date-selector">
+                        <select>
+                            <option>05</option>
+                        </select>
+                        <select>
+                            <option>January</option>
+                        </select>
+                        <select>
+                            <option>2026</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Notes & Contact Phone</label>
+                    <textarea placeholder="Add any special requests, and your phone number"></textarea>
+                </div>
+
+                <div class="estimated-total">
+                    <p class="label">Estimated Total</p>
+                    <p class="formula">Quantity × Price = Total</p>
+                    <p class="calculation"><span id="calcQty">5</span> piglets × ₦160,500 = <span id="calcTotal">₦802,500</span></p>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn-cancel-modal" id="closeModal">Cancel</button>
+                    <button type="submit" class="btn-send-request"><i class="far fa-paper-plane"></i> Send Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="PD.js"></script>
+</body>
+</html>

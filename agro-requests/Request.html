@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Requests | Basket Chain</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-icons">
+                <div class="icon-item"><i class="fas fa-th-large"></i></div>
+                <div class="icon-item"><i class="fas fa-shopping-basket"></i></div>
+                <div class="icon-item active"><i class="fas fa-file-alt"></i></div>
+                <div class="icon-item"><i class="fas fa-heart"></i></div>
+                <div class="icon-item"><i class="fas fa-comment-dots"></i></div>
+                <div class="icon-item"><i class="fas fa-cog"></i></div>
+                <div class="icon-item"><i class="fas fa-question-circle"></i></div>
+            </div>
+            <div class="logout-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navigation -->
+            <nav class="top-nav">
+                <div class="brand">Basket Chain</div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search products, farmers, location...">
+                </div>
+                <div class="nav-actions">
+                    <i class="far fa-heart"></i>
+                    <i class="far fa-bell"></i>
+                    <div class="user-profile-circle" id="userInitials">RH</div>
+                </div>
+            </nav>
+
+            <div class="content-body">
+                <div class="page-header">
+                    <h1>My Requests</h1>
+                    <p>Track all your product requests and orders</p>
+                </div>
+
+                <!-- Status Tabs -->
+                <div class="status-tabs">
+                    <button class="tab-btn active" data-status="all">All</button>
+                    <button class="tab-btn" data-status="pending">Pending</button>
+                    <button class="tab-btn" data-status="accepted">Accepted</button>
+                    <button class="tab-btn" data-status="declined">Declined</button>
+                </div>
+
+                <!-- Requests List -->
+                <div class="requests-list">
+                    <!-- Request Card 1 -->
+                    <div class="request-card" data-status="pending">
+                        <div class="request-main">
+                            <div class="product-img-circle">
+                                <!-- Image Placeholder -->
+                            </div>
+                            <div class="request-info">
+                                <h3>Golden Cow</h3>
+                                <p>From: John Adebayo</p>
+                                <p>Quantity: 2</p>
+                                <p>Requested: Dec 22, 2025</p>
+                                <p class="price">₦3,500,000 total</p>
+                            </div>
+                        </div>
+                        <div class="status-badge pending">Pending</div>
+                        <div class="request-actions">
+                            <button class="btn-view">View Details</button>
+                            <button class="btn-cancel">Cancel Request</button>
+                        </div>
+                    </div>
+
+                    <!-- Request Card 2 -->
+                    <div class="request-card" data-status="pending">
+                        <div class="request-main">
+                            <div class="product-img-circle">
+                                <!-- Image Placeholder -->
+                            </div>
+                            <div class="request-info">
+                                <h3>Billy Goat</h3>
+                                <p>From: Chisom Ajah</p>
+                                <p>Quantity: 1</p>
+                                <p>Requested: Dec 22, 2025</p>
+                                <p class="price">₦500,000 total</p>
+                            </div>
+                        </div>
+                        <div class="status-badge pending">Pending</div>
+                        <div class="request-actions">
+                            <button class="btn-view">View Details</button>
+                            <button class="btn-cancel">Cancel Request</button>
+                        </div>
+                    </div>
+
+                    <!-- Request Card 3 -->
+                    <div class="request-card" data-status="accepted">
+                        <div class="request-main">
+                            <div class="product-img-circle">
+                                <!-- Image Placeholder -->
+                            </div>
+                            <div class="request-info">
+                                <h3>Pinkie Piglets</h3>
+                                <p>From: John Adebayo</p>
+                                <p>Quantity: 7</p>
+                                <p>Requested: Dec 19, 2025</p>
+                                <p class="price">₦2,670,000 total</p>
+                            </div>
+                        </div>
+                        <div class="status-badge accepted">Accepted</div>
+                        <div class="request-actions">
+                            <button class="btn-view">Request Again</button>
+                            <button class="btn-cancel">Cancel Request</button>
+                        </div>
+                    </div>
+
+                    <!-- Request Card 4 -->
+                    <div class="request-card" data-status="accepted">
+                        <div class="request-main">
+                            <div class="product-img-circle">
+                                <!-- Image Placeholder -->
+                            </div>
+                            <div class="request-info">
+                                <h3>Native Fowl</h3>
+                                <p>From: Smith Richmond</p>
+                                <p>Quantity: 2</p>
+                                <p>Requested: Nov 30, 2025</p>
+                                <p class="price">₦45,000 total</p>
+                            </div>
+                        </div>
+                        <div class="status-badge accepted">Accepted</div>
+                        <div class="request-actions">
+                            <button class="btn-view">Request Again</button>
+                            <button class="btn-cancel">Cancel Request</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
