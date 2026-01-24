@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Messages | Basket Chain</title>
+    <link rel="stylesheet" href="../Dashboard.css">
     <link rel="stylesheet" href="Message .css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -11,38 +12,66 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <div class="dashboard-wrapper">
+    <div class="dashboard-container">
         <!-- Sidebar -->
         <aside class="sidebar">
-            <div class="sidebar-icons">
-                <div class="icon-item"><i class="fas fa-th-large"></i></div>
-                <div class="icon-item"><i class="fas fa-shopping-basket"></i></div>
-                <div class="icon-item"><i class="fas fa-file-alt"></i></div>
-                <div class="icon-item"><i class="fas fa-heart"></i></div>
-                <div class="icon-item active"><i class="fas fa-comment-dots"></i></div>
-                <div class="icon-item"><i class="fas fa-cog"></i></div>
-                <div class="icon-item"><i class="fas fa-question-circle"></i></div>
+            <button class="toggle-sidebar" onclick="toggleSidebar()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="sidebar-menu">
+                <div class="menu-item" onclick="window.location.href='../Dashboard.html'"> 
+                    <i class="fas fa-th-large"></i> 
+                    <span class="menu-label">Dashboard</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../MP.html'">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="menu-label">Browse Marketplace</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../agro-requests/Request.html'">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span class="menu-label">My Requests</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../Wishlist/Wishlist.html'">
+                    <i class="fas fa-heart"></i>
+                    <span class="menu-label">Wishlist</span>
+                </div>
+                <div class="menu-item active">
+                    <i class="fas fa-comment-alt"></i>
+                    <span class="menu-label">Messages</span>
+                </div>
+                <div class="divider"></div>
+                <div class="menu-item" onclick="window.location.href='../Settings.html'">
+                    <i class="fas fa-cog"></i>
+                    <span class="menu-label">Settings</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fas fa-question-circle"></i>
+                    <span class="menu-label">Help</span>
+                </div>
             </div>
-            <div class="logout-icon">
-                <i class="fas fa-sign-out-alt"></i>
+            <div class="logout-section">
+                <div class="menu-item logout" onclick="window.location.href='../index.html'">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="menu-label">Logout</span>
+                </div>
             </div>
         </aside>
 
         <!-- Main Content -->
         <main class="main-content">
-            <!-- Top Navigation -->
-            <nav class="top-nav">
-                <div class="brand">Basket Chain</div>
+            <!-- Header -->
+            <header class="header">
+                <div class="logo">Basket Chain</div>
                 <div class="search-bar">
                     <i class="fas fa-search"></i>
                     <input type="text" placeholder="Search products, farmers, location...">
                 </div>
-                <div class="nav-actions">
+                <div class="header-actions">
                     <i class="far fa-heart"></i>
                     <i class="far fa-bell"></i>
-                    <div class="user-profile-circle" id="userInitials">RH</div>
+                    <div class="user-profile"><span>RH</span></div>
                 </div>
-            </nav>
+            </header>
 
             <div class="messages-container">
                 <!-- Left Pane: Conversation List -->

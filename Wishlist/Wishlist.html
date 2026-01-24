@@ -4,25 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basket Chain - My Wishlist</title>
+    <link rel="stylesheet" href="../Dashboard.css">
     <link rel="stylesheet" href="Wishlist.css">
-    <!-- Lucide Icons for the sidebar and header -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <div class="container">
+    <div class="dashboard-container">
         <!-- Sidebar -->
         <aside class="sidebar">
-            <div class="sidebar-icons">
-                <div class="icon-item"><i data-lucide="layout-grid"></i></div>
-                <div class="icon-item"><i data-lucide="shopping-basket"></i></div>
-                <div class="icon-item"><i data-lucide="clipboard-list"></i></div>
-                <div class="icon-item active"><i data-lucide="heart"></i></div>
-                <div class="icon-item"><i data-lucide="message-square"></i></div>
-                <div class="icon-item"><i data-lucide="settings"></i></div>
-                <div class="icon-item"><i data-lucide="help-circle"></i></div>
+            <button class="toggle-sidebar" onclick="toggleSidebar()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="sidebar-menu">
+                <div class="menu-item" onclick="window.location.href='../Dashboard.html'"> 
+                    <i class="fas fa-th-large"></i> 
+                    <span class="menu-label">Dashboard</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../MP.html'">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="menu-label">Browse Marketplace</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../agro-requests/Request.html'">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span class="menu-label">My Requests</span>
+                </div>
+                <div class="menu-item active">
+                    <i class="fas fa-heart"></i>
+                    <span class="menu-label">Wishlist</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='../agro-messages/Message.html'">
+                    <i class="fas fa-comment-alt"></i>
+                    <span class="menu-label">Messages</span>
+                </div>
+                <div class="divider"></div>
+                <div class="menu-item" onclick="window.location.href='../Settings.html'">
+                    <i class="fas fa-cog"></i>
+                    <span class="menu-label">Settings</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fas fa-question-circle"></i>
+                    <span class="menu-label">Help</span>
+                </div>
             </div>
-            <div class="logout-icon">
-                <i data-lucide="log-out"></i>
+            <div class="logout-section">
+                <div class="menu-item logout" onclick="window.location.href='../index.html'">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="menu-label">Logout</span>
+                </div>
             </div>
         </aside>
 
@@ -32,15 +60,13 @@
             <header class="header">
                 <div class="logo">Basket Chain</div>
                 <div class="search-bar">
-                    <i data-lucide="search"></i>
+                    <i class="fas fa-search"></i>
                     <input type="text" placeholder="Search products, farmers, location...">
                 </div>
                 <div class="header-actions">
-                    <i data-lucide="heart"></i>
-                    <i data-lucide="bell"></i>
-                    <div class="user-avatar">
-                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="User Avatar">
-                    </div>
+                    <i class="far fa-heart"></i>
+                    <i class="far fa-bell"></i>
+                    <div class="user-profile"><span>RH</span></div>
                 </div>
             </header>
 

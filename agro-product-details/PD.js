@@ -1,4 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Get product ID from URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('id') || '12093';
+
     // 1. Dynamic User Initials from localStorage
     const userData = JSON.parse(localStorage.getItem('agro_user'));
     const userInitials = document.getElementById('userInitials');
@@ -152,5 +156,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 window.location.href = '../agro-login-page/index.html';
             }
         });
+    }
+});
+
+// Toggle Sidebar
+function toggleSidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.classList.toggle('collapsed');
+    localStorage.setItem('sidebarCollapsed', sidebar.classList.contains('collapsed'));
+}
+
+// Restore sidebar state
+window.addEventListener('DOMContentLoaded', () => {
+    const sidebar = document.querySelector('.sidebar');
+    const isCollapsed = localStorage.getItem('sidebarCollapsed') === 'true';
+    if (isCollapsed) {
+        sidebar.classList.add('collapsed');
     }
 });

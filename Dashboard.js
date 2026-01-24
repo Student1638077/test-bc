@@ -123,5 +123,31 @@ document.addEventListener('DOMContentLoaded', () => {
             window.location.href = 'Login.html';
         }
     });
+
+    // Add click handlers to all View Details buttons
+    const detailButtons = document.querySelectorAll('.view-details-btn');
+    detailButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productCard = e.target.closest('.product-card');
+            const productId = productCard.dataset.productId || '12093';
+            window.location.href = `agro-product-details/PD.html?id=${productId}`;
+        });
+    });
 });
 
+
+// Toggle Sidebar
+function toggleSidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.classList.toggle('collapsed');
+    localStorage.setItem('sidebarCollapsed', sidebar.classList.contains('collapsed'));
+}
+
+// Restore sidebar state on page load
+document.addEventListener('DOMContentLoaded', () => {
+    const sidebar = document.querySelector('.sidebar');
+    const isCollapsed = localStorage.getItem('sidebarCollapsed') === 'true';
+    if (isCollapsed) {
+        sidebar.classList.add('collapsed');
+    }
+});

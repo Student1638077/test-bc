@@ -1,68 +1,78 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // Get user data from localStorage
-    const userData = JSON.parse(localStorage.getItem('agro_user'));
-    const userInitials = document.getElementById('userInitials');
+// Toggle Sidebar
+function toggleSidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.classList.toggle('collapsed');
+    localStorage.setItem('sidebarCollapsed', sidebar.classList.contains('collapsed'));
+}
 
-    if (userData && userData.fullName) {
-        const names = userData.fullName.split(' ');
-        let initials = '';
-        if (names.length >= 2) {
-            initials = names[0][0] + names[1][0];
-        } else {
-            initials = names[0][0] + (names[0][1] || '');
-        }
-        userInitials.innerText = initials.toUpperCase();
-    } else {
-        userInitials.innerText = "RH";
+// Restore sidebar state
+document.addEventListener('DOMContentLoaded', () => {
+    const sidebar = document.querySelector('.sidebar');
+    const isCollapsed = localStorage.getItem('sidebarCollapsed') === 'true';
+    if (isCollapsed) {
+        sidebar.classList.add('collapsed');
     }
 
-    // Sidebar navigation interaction
-    const sidebarIcons = document.querySelectorAll('.icon-item');
-    sidebarIcons.forEach(icon => {
-        icon.addEventListener('click', () => {
-            sidebarIcons.forEach(i => i.classList.remove('active'));
-            icon.classList.add('active');
+    // Add click handlers to all View Details buttons
+    const detailButtons = document.querySelectorAll('.btn-details');
+    detailButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productCard = e.target.closest('.product-card');
+            const productId = productCard.dataset.productId || '12093';
+            window.location.href = `agro-product-details/PD.html?id=${productId}`;
         });
     });
 
-    // Wishlist toggle
-    const wishlistBtns = document.querySelectorAll('.wishlist-btn');
-    wishlistBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            const icon = btn.querySelector('i');
-            icon.classList.toggle('far');
-            icon.classList.toggle('fas');
-            icon.style.color = icon.classList.contains('fas') ? '#e74c3c' : '#666';
-        });
-    });
-
-    // Logout simulation
-    const logoutBtn = document.querySelector('.logout-icon');
-    logoutBtn.addEventListener('click', () => {
-        if (confirm("Are you sure you want to logout?")) {
-            const userData = JSON.parse(localStorage.getItem('agro_user'));
-            if (userData) {
-                userData.isLoggedIn = false;
-                localStorage.setItem('agro_user', JSON.stringify(userData));
-            }
-            alert("Logged out successfully!");
-            window.location.href = '../agro-login-page/index.html';
-        }
-    });
-
-    // Filter search simulation
-    const filterSearch = document.querySelector('.filter-search input');
-    filterSearch.addEventListener('input', (e) => {
-        const searchTerm = e.target.value.toLowerCase();
-        const productCards = document.querySelectorAll('.product-card');
+    // Handle custom select dropdowns
+    document.querySelectorAll('.custom-select').forEach(select => {
+        const selected = select.querySelector('.select-selected');
+        const dropdown = select.querySelector('.select-dropdown');
         
-        productCards.forEach(card => {
-            const title = card.querySelector('h3').innerText.toLowerCase();
-            if (title.includes(searchTerm)) {
+        selected.addEventListener('click', (e) => {
+            e.stopPropagation();
+            document.querySelectorAll('.select-dropdown').forEach(d => {
+                if (d !== dropdown) d.classList.remove('show');
+            });
+            dropdown.classList.toggle('show');
+        });
+
+        select.querySelectorAll('.select-option').forEach(option => {
+            option.addEventListener('click', () => {
+                const value = option.getAttribute('data-value');
+                selected.querySelector('span').textContent = value;
+                dropdown.classList.remove('show');
+            });
+        });
+    });
+
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', () => {
+        document.querySelectorAll('.select-dropdown').forEach(d => d.classList.remove('show'));
+    });
+
+    // Search functionality
+    const searchInput = document.querySelector('.filter-search input');
+    searchInput.addEventListener('input', (e) => {
+        const searchTerm = e.target.value.toLowerCase();
+        document.querySelectorAll('.product-card').forEach(card => {
+            const title = card.querySelector('h3').textContent.toLowerCase();
+            const farmer = card.querySelector('.farmer-info span').textContent.toLowerCase();
+            if (title.includes(searchTerm) || farmer.includes(searchTerm)) {
                 card.style.display = 'block';
             } else {
                 card.style.display = 'none';
             }
+        });
+    });
+
+    // Wishlist toggle
+    document.querySelectorAll('.wishlist-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const icon = btn.querySelector('i');
+            icon.classList.toggle('far');
+            icon.classList.toggle('fas');
+            icon.style.color = icon.classList.contains('fas') ? '#e74c3c' : '#666';
         });
     });
 });
